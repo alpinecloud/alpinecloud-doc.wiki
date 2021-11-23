@@ -5,4 +5,5 @@
 * https://github.com/davidmoten/state-machine
 * https://github.com/statefulj/statefulj (http://www.statefulj.io/)
 * Squirrel State Machine (http://hekailiang.github.io/squirrel/)
+* https://github.com/entzik/status-machina
 
