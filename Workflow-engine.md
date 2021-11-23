@@ -4,4 +4,5 @@
 * https://github.com/stateless4j/stateless4j
 * https://github.com/davidmoten/state-machine
 * https://github.com/statefulj/statefulj (http://www.statefulj.io/)
+* Squirrel State Machine (http://hekailiang.github.io/squirrel/)
 
